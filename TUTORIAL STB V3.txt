@@ -1,0 +1,46 @@
+--------------INSTALAÇAO NO UBUNTU 18.04-----------------
+
+
+COMANDO 1   sudo apt-get update -y
+
+COMANDO 2   sudo apt install nginx
+
+COMANDO 3   sudo ufw app list
+
+COMANDO 4   sudo ufw allow 'Nginx HTTP' 
+
+COMANDO 5   sudo ufw status
+
+COMANDO 6   systemctl status nginx
+
+-----------Apos dar comando 6 aperte na teclado a letra Q para sair-----------------
+
+
+COMANDO 7   sudo apt-get install bind9 php7.2-fpm php7.2-common php7.2-mbstring php7.2-xmlrpc php7.2-soap php7.2-gd php7.2-xml php7.2-intl php7.2-mysql php7.2-cli php7.2-zip php7.2-curl
+
+
+-------------Enviar os arquivos via ftp--------------------
+
+
+ PASSO 1     Substituir a pasta nginx em => /etc/
+
+ PASSO 2     Mudar o IP nos arquivos .db da pasta bind.
+
+ PASSO 3     Substituir a pasta bind em => /etc/
+
+ PASSO 4     Mudar o DNS no arquivo config.php dentro da pasta STB.
+
+ PASSO 5     Delete o index.html que está em => /var/www/html
+ 
+ PASSO 6     Envie os arquivos da pasta STB para => /var/www/html
+		
+ PASSO 7     Delete o index.html que está em => /usr/share/nginx/html
+
+ PASSO 8     mandar os arquivos da pasta stb para = /usr/share/nginx/html
+		
+	
+--------------reiniciar os serviços: nginx e Bind 9------------------------
+
+COMANDO 1     sudo service nginx restart
+
+COMANDO 2     sudo service bind9 restart
